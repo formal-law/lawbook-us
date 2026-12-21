@@ -1,0 +1,5 @@
+include ../constitution/presidency.parts
+record roster.law as poll
+record returns.law
+record term.law
+contract presidency.contract

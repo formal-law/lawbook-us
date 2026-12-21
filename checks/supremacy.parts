@@ -1,0 +1,4 @@
+include ../constitution/supremacy.parts
+record priority.law
+record state-law.law
+extend Provision
